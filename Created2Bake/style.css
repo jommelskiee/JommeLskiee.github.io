@@ -1,0 +1,35 @@
+:root{--ube:#4b2a7b;--lilac:#efe7fa;--mango:#ffbf2f;--leaf:#1f5c43;--ink:#241636;--bg:#fff}
+*{box-sizing:border-box}
+body{margin:0;font-family:"Figtree",system-ui,sans-serif;background:var(--bg);color:var(--ink);line-height:1.6}
+h1,h2,h3,.brand{font-family:"Fraunces",Georgia,serif;line-height:1.15}
+header,main>*,footer{padding:20px max(20px,calc(50% - 500px))}
+header{display:flex;flex-wrap:wrap;gap:16px;justify-content:space-between;align-items:center;background:var(--ube);color:#fff}
+.brand{font-size:1.4rem} nav a{color:#fff;margin-right:20px}
+.hero{background:var(--ube);color:#fff;padding-top:56px;padding-bottom:64px;border-bottom:14px solid var(--leaf)}
+h1{font-size:clamp(2.2rem,6vw,4rem);max-width:14ch;margin:0 0 16px}
+.button{display:inline-block;background:var(--mango);color:var(--ink);padding:12px 26px;border-radius:40px;font-weight:600;text-decoration:none}
+h2{color:var(--ube);margin:24px 0 16px}
+.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(250px,1fr));gap:28px}
+.photo{position:relative;aspect-ratio:1;background:var(--lilac);border-radius:50% 50% 12px 12px;overflow:hidden;display:grid;place-items:center;color:var(--ube)}
+.photo img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
+.row{display:flex;justify-content:space-between;gap:12px;align-items:baseline}
+h3{margin:14px 0 0} article p{margin:4px 0}
+.order{background:var(--lilac);margin-top:32px}
+a:focus-visible{outline:3px solid var(--mango);outline-offset:3px}
+
+/* Elegant theme: plum, gold and blush */
+:root{--ube:#4a1f52;--mango:#e4bd6a;--leaf:#b98a3e;--lilac:#f6e3e8;--ink:#2e1a2f}
+body{background:linear-gradient(160deg,#fffaf3,#fbeaee 55%,#f1e6f6) fixed}
+h1,h2,h3,.brand{font-family:"Cormorant Garamond",Georgia,serif}
+.brand{font-size:1.9rem;color:#f3d89c;margin:0}
+h2{font-size:2.1rem} h3{font-size:1.45rem}
+header,.hero,footer{background:radial-gradient(circle at 85% 10%,#8a3f74,transparent 55%),linear-gradient(135deg,#35143f,#5b2457);color:#fff}
+header{border-bottom:1px solid var(--mango)}
+.hero{border-bottom:4px double var(--mango);text-align:center}
+.hero h1{margin-inline:auto}
+.button{background:linear-gradient(135deg,#f3d89c,#d6a853)}
+.photo{border:1px solid var(--leaf);outline:1px solid var(--leaf);outline-offset:4px;background:linear-gradient(145deg,#fbeaee,#eadcf3);border-radius:999px 999px 8px 8px}
+.grid{padding-top:6px}
+.order{background:#ffffff99;border-block:1px solid var(--mango);text-align:center}
+footer{text-align:center;border-top:4px double var(--mango)}
+footer p{margin:4px} footer a{color:#f3d89c}
